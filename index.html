@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Parkcount: parking occupancy study app for iPhone</title>
+<meta name="description" content="Parkcount is a parking occupancy study app for iPhone. Draw the lots and block faces on a map, walk a round every hour, and get occupancy by hour, the peak and a PDF or CSV report.">
+<meta name="theme-color" content="#F5F6F3" />
+<link rel="icon" href="icon.png" />
+<link rel="stylesheet" href="style.css" />
+<link rel="canonical" href="https://tajimaru1209.github.io/parkcount-site/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is there an app for a parking occupancy study?", "acceptedAnswer": {"@type": "Answer", "text": "Parkcount is built for parking occupancy and utilization studies. You draw each lot and block face on a map, then walk the area every hour or so and count the parked cars in each zone. It works out occupancy by round and by zone."}}, {"@type": "Question", "name": "What does the Parkcount report show?", "acceptedAnswer": {"@type": "Answer", "text": "A PDF with a map colored by occupancy at the peak, the peak occupancy and time, the zones at or above 85%, a chart by round, a zone-by-round table and a method page with an observer signature line. A CSV has every count."}}, {"@type": "Question", "name": "Does Parkcount need my location?", "acceptedAnswer": {"@type": "Answer", "text": "No. You move the map by searching an address and draw the zones by tapping. The app never asks for location access, and your studies stay on your device."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Parkcount: Parking Study", "description": "Parking occupancy study app for iPhone. Draw lots and block faces, walk a round every hour, and get occupancy by hour, the peak and a PDF or CSV report.", "operatingSystem": "iOS 17.0 or later", "applicationCategory": "Business", "url": "https://tajimaru1209.github.io/parkcount-site/", "inLanguage": ["en"], "author": {"@type": "Person", "name": "Hiroaki Tajima", "url": "https://tajimaru1209.github.io/"}, "offers": {"@type": "Offer", "price": "1.99", "priceCurrency": "USD"}}</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <img src="icon.png" alt="Parkcount app icon" />
+    <div>
+      <div class="eyebrow">Support &amp; Privacy</div>
+      <h1>Parkcount</h1>
+    </div>
+  </div>
+  <p class="lead">Parking occupancy studies on foot. Draw the lots and block faces on a map, walk a round every hour, and count the cars in each zone. Get occupancy by hour, the peak and the zones over 85%, as a PDF and a CSV.</p>
+  <div class="badges">
+    <span>No account</span><span>No ads</span><span>No location access</span><span>Stays on your device</span><span>iPhone &amp; iPad</span>
+  </div>
+  <p class="jump"><a href="#contact">Contact</a> · <a href="#faq">FAQ</a> · <a href="#privacy">Privacy Policy</a></p>
+
+  <h2>How to Use</h2>
+  <ol class="steps">
+    <li><strong>Start a study.</strong> Tap New Study, give it a name and the area or city, and pick how often you will walk a round (30 minutes, 1 hour or 2 hours).</li>
+    <li><strong>Map your zones.</strong> Search an address to move the map. Tap Add Curb and tap along the curb from one end of the block face to the other, or tap Add Lot and tap each corner of the lot. Parkcount suggests a space count (20 ft per curb space, about 340 sq ft per stall in a lot). Correct it, and add a rule such as 2-hour or Permit.</li>
+    <li><strong>Set the walking order.</strong> Open Walking order and drag the zones to match your route. Each round asks for them in this order.</li>
+    <li><strong>Walk a round.</strong> Tap Start Round. For each zone, tap + for every parked car, or use Empty, Full or +5. Can&rsquo;t get into a lot? Tap Not counted. The map fills in with color as you go. Tap Finish when you are done.</li>
+    <li><strong>Send the results.</strong> Open the study to see occupancy by round, the peak, and every zone by round. Tap Share Report (PDF) or Export Counts (CSV).</li>
+  </ol>
+
+  <h2 id="questions">Questions people ask before downloading</h2>
+  <h3>Is there an app for a parking occupancy study?</h3>
+  <p>Parkcount is built for parking occupancy and utilization studies. You draw each lot and block face on a map, then walk the area every hour or so and count the parked cars in each zone. It works out occupancy by round and by zone.</p>
+  <h3>What does the report show?</h3>
+  <p>A PDF with a map colored by occupancy at the peak, the peak occupancy and time, the zones at or above 85%, a chart by round, a zone-by-round table and a method page with an observer signature line. A CSV has every count.</p>
+  <h3>Does it need my location?</h3>
+  <p>No. You move the map by searching an address and draw the zones by tapping. The app never asks for location access.</p>
+
+  <h2 id="contact">Contact</h2>
+  <p>Found a bug, have a question, or want to suggest a feature? Email us. We usually reply within a few days.</p>
+  <div class="card">
+    <p class="label">Email</p>
+    <p class="value"><a href="mailto:tajimaru1209@gmail.com?subject=Parkcount%20Support">tajimaru1209@gmail.com</a></p>
+  </div>
+
+  <h2 id="faq">FAQ</h2>
+  <div class="faq">
+    <p><strong>How is occupancy worked out?</strong><br />Parked vehicles divided by legal spaces, over the zones counted in that round. A car parked where there is no legal space still counts, so a zone can go over 100%.</p>
+    <p><strong>Why 85%?</strong><br />Planners usually treat a block or lot above about 85% full as effectively full: drivers start circling to find a space. You can change it to anything from 70% to 95% for each study.</p>
+    <p><strong>What if I can&rsquo;t count a zone?</strong><br />Tap Not counted and pick a reason (gated, event, construction, couldn&rsquo;t see it). The zone is left out of that round&rsquo;s total instead of counting as empty, and the report lists it.</p>
+    <p><strong>How good is the suggested space count?</strong><br />It is a starting point from the length of the curb or the size of the lot. Subtract driveways, hydrants and no-parking stretches, or count the striped stalls, and type the real number.</p>
+    <p><strong>Can I count the same area on another day?</strong><br />Yes. Open the study, tap the menu and choose Same Zones, New Day. The zones are copied with no counts, so you can compare a weekday with a Saturday.</p>
+    <p><strong>Can I fix a count after a round?</strong><br />Yes. Touch and hold the round under the map and choose Fix Counts, or Delete Round.</p>
+    <p><strong>What happens if I delete the app?</strong><br />Your studies are stored only on your device, so they are deleted with the app. Export a PDF or CSV of studies you want to keep.</p>
+  </div>
+
+  <section id="privacy">
+    <h2>Privacy Policy</h2>
+    <p class="updated">Last updated: December 12, 2026</p>
+    <p>Parkcount does not collect, store or share any personal data. Everything you enter and count stays on your device.</p>
+    <h3>Location</h3>
+    <p>The app does not ask for or use your location. You move the map by searching an address and draw zones by tapping.</p>
+    <h3>Maps and address search</h3>
+    <p>To show maps, search addresses and draw report maps, the app uses Apple&rsquo;s MapKit services. Apple handles those requests under its own privacy policy. We never receive them.</p>
+    <h3>Studies and reports</h3>
+    <p>Zones, counts, notes and your name are saved only on your device. PDF and CSV files are created on your device and leave it only when you share them yourself.</p>
+    <h3>Analytics and ads</h3>
+    <p>The app contains no ads, no analytics and no tracking of any kind.</p>
+    <h3>Children</h3>
+    <p>The app does not knowingly collect any information from anyone, including children under 13.</p>
+    <h3>Changes</h3>
+    <p>If this policy changes, the new version will be posted on this page with a new date.</p>
+    <h3>Contact</h3>
+    <p>Questions about privacy: <a href="mailto:tajimaru1209@gmail.com">tajimaru1209@gmail.com</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Hiroaki Tajima. Parkcount is an independent app.</p>
+  </footer>
+</div>
+<p style="text-align:center;margin:28px 0 0;font-size:14px"><a href="https://tajimaru1209.github.io/">More apps by this developer</a></p>
+</body>
+</html>
